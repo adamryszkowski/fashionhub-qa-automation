@@ -1,0 +1,31 @@
+{
+  "name": "fashionhub-qa-automation",
+  "version": "1.0.0",
+  "description": "Cross-browser, multi-environment automated test suite for the FashionHub demo app, plus a GitHub open pull request CSV exporter.",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:local": "cross-env TEST_ENV=local playwright test",
+    "test:staging": "cross-env TEST_ENV=staging playwright test",
+    "test:production": "cross-env TEST_ENV=production playwright test",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "preprs": "npm run build",
+    "prs": "node dist/scripts/export-open-prs.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.2.0",
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.4.2",
+    "typescript": "^7.0.2"
+  }
+}

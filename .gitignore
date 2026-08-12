@@ -1,0 +1,30 @@
+# Claude Code local settings
+.claude/
+
+# Dependencies
+node_modules/
+
+# Compiled output
+dist/
+
+# Playwright
+/playwright-report/
+/test-results/
+/blob-report/
+/playwright/.cache/
+
+# Generated CSV output
+/output/
+
+# Environment secrets
+.env
+.env.local
+
+# Editor/OS noise
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Logs
+npm-debug.log*
